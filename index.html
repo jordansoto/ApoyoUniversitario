@@ -5,92 +5,267 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="ApoyoUniversitario: recursos, tutorías y orientación para estudiantes."
+      content="ApoyoUniversitario: tutorias premium, plan academico personalizado y acompanamiento para universitarios."
     />
-    <title>ApoyoUniversitario</title>
+    <title>ApoyoUniversitario | Mentoria Universitaria Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="bg-aurora" aria-hidden="true"></div>
     <header class="header">
       <div class="container nav">
-        <a href="#inicio" class="brand">ApoyoUniversitario</a>
-        <button class="menu-toggle" aria-label="Abrir menú">☰</button>
-        <nav class="menu">
+        <a href="#inicio" class="brand">
+          <span class="brand-mark">AU</span>
+          <span>ApoyoUniversitario</span>
+        </a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-menu"
+          aria-label="Abrir menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="main-menu" class="menu">
           <a href="#inicio">Inicio</a>
           <a href="#servicios">Servicios</a>
-          <a href="#beneficios">Beneficios</a>
+          <a href="#metodo">Metodo</a>
+          <a href="#testimonios">Resultados</a>
           <a href="#contacto">Contacto</a>
         </nav>
       </div>
     </header>
 
     <main>
-      <section id="inicio" class="hero">
-        <div class="container hero-content">
-          <h1>Impulsa tu rendimiento universitario</h1>
-          <p>
-            Te acompañamos con tutorías personalizadas, guías de estudio y
-            asesoría académica para que alcances tus metas.
-          </p>
-          <a href="#contacto" class="btn">Solicitar información</a>
+      <section id="inicio" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Mentoria universitaria de alto impacto</p>
+            <h1>Convierte tu esfuerzo en resultados academicos reales.</h1>
+            <p class="lead">
+              Disenamos una estrategia personalizada para que organices tu
+              semestre, mejores tus notas y avances con claridad en cada
+              evaluacion.
+            </p>
+            <div class="hero-actions">
+              <a href="#contacto" class="btn btn-primary">Agenda una sesion</a>
+              <a href="#servicios" class="btn btn-secondary">Ver programas</a>
+            </div>
+            <div class="hero-metrics">
+              <article>
+                <h3>+1,200</h3>
+                <p>Estudiantes acompanados</p>
+              </article>
+              <article>
+                <h3>92%</h3>
+                <p>Mejora de rendimiento reportada</p>
+              </article>
+              <article>
+                <h3>24/7</h3>
+                <p>Seguimiento y recursos digitales</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <p class="panel-title">Plan de progreso inteligente</p>
+            <ul>
+              <li>
+                <span>01</span>
+                Diagnostico inicial y objetivos por materia.
+              </li>
+              <li>
+                <span>02</span>
+                Ruta semanal con tecnicas activas de estudio.
+              </li>
+              <li>
+                <span>03</span>
+                Simulaciones previas a examenes y feedback experto.
+              </li>
+              <li>
+                <span>04</span>
+                Tablero de avance con ajustes quincenales.
+              </li>
+            </ul>
+          </aside>
         </div>
       </section>
 
       <section id="servicios" class="section">
         <div class="container">
-          <h2>Nuestros servicios</h2>
-          <div class="cards">
+          <div class="section-heading">
+            <p class="eyebrow">Servicios premium</p>
+            <h2>Un ecosistema academico completo para destacar.</h2>
+          </div>
+          <div class="cards cards-services">
             <article class="card">
-              <h3>Tutorías 1:1</h3>
+              <p class="card-kicker">Mentoria</p>
+              <h3>Tutorias 1:1 especializadas</h3>
               <p>
-                Sesiones enfocadas en tus materias y dudas puntuales para avanzar
-                con claridad.
+                Sesiones con enfoque por carrera y nivel de dificultad, con
+                resolucion guiada de contenidos clave.
               </p>
             </article>
             <article class="card">
-              <h3>Plan de estudio</h3>
+              <p class="card-kicker">Estrategia</p>
+              <h3>Planificacion academica avanzada</h3>
               <p>
-                Organización semanal, técnicas de aprendizaje y seguimiento de
-                objetivos.
+                Estructura de estudio semanal, priorizacion de carga y sistema
+                de objetivos medibles.
               </p>
             </article>
             <article class="card">
-              <h3>Preparación de exámenes</h3>
+              <p class="card-kicker">Performance</p>
+              <h3>Preparacion de examenes</h3>
               <p>
-                Estrategias, simulacros y revisión de temas clave para llegar con
-                confianza.
+                Simulacros, bancos de preguntas y tecnicas para rendir bajo
+                presion con seguridad.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-kicker">Productividad</p>
+              <h3>Habitos y foco profundo</h3>
+              <p>
+                Metodos de concentracion, gestion de energia y rutinas para
+                estudiar mejor en menos tiempo.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-kicker">Comunicacion</p>
+              <h3>Presentaciones y trabajos</h3>
+              <p>
+                Estructura de informes, storytelling academico y entrenamiento
+                para exposiciones efectivas.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-kicker">Orientacion</p>
+              <h3>Asesoria integral de carrera</h3>
+              <p>
+                Acompanamiento en decisiones de especializacion, practicas y
+                proyeccion profesional.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="beneficios" class="section alt">
-        <div class="container">
-          <h2>¿Por qué elegirnos?</h2>
-          <ul class="benefits">
-            <li>Metodología práctica y adaptada a tu ritmo.</li>
-            <li>Materiales claros y actualizados.</li>
-            <li>Atención cercana y acompañamiento continuo.</li>
-            <li>Modalidad flexible: online o presencial.</li>
-          </ul>
+      <section id="metodo" class="section section-soft">
+        <div class="container method-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Metodo AU</p>
+            <h2>Una metodologia clara, medible y adaptable.</h2>
+            <p class="lead">
+              Combinamos analisis academico, acompanamiento humano y recursos
+              digitales para construir resultados sostenibles.
+            </p>
+          </div>
+          <ol class="timeline">
+            <li>
+              <h3>Evaluamos tu punto de partida</h3>
+              <p>
+                Identificamos brechas de aprendizaje y mapeamos objetivos por
+                periodo academico.
+              </p>
+            </li>
+            <li>
+              <h3>Disenamos un plan de accion</h3>
+              <p>
+                Definimos estrategias de estudio, calendario y metas semanales
+                realistas.
+              </p>
+            </li>
+            <li>
+              <h3>Ejecutamos con seguimiento continuo</h3>
+              <p>
+                Revisiones periodicas, ajustes tacticos y soporte para mantener
+                consistencia.
+              </p>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <section id="contacto" class="section">
+      <section id="testimonios" class="section">
         <div class="container">
-          <h2>Contáctanos</h2>
+          <div class="section-heading">
+            <p class="eyebrow">Resultados</p>
+            <h2>Estudiantes que transformaron su desempeno.</h2>
+          </div>
+          <div class="cards cards-testimonials">
+            <article class="quote-card">
+              <p>
+                "Pase de reprobar parciales a cerrar el semestre con promedio
+                notable. El plan fue super practico."
+              </p>
+              <h3>Camila R.</h3>
+              <span>Ingenieria Industrial</span>
+            </article>
+            <article class="quote-card">
+              <p>
+                "La organizacion y el seguimiento hicieron toda la diferencia.
+                Estudio menos horas, pero con mas foco."
+              </p>
+              <h3>Daniel M.</h3>
+              <span>Administracion</span>
+            </article>
+            <article class="quote-card">
+              <p>
+                "Me ayudaron a preparar examenes complejos con simulaciones y
+                feedback claro. Recomiendo totalmente."
+              </p>
+              <h3>Valentina P.</h3>
+              <span>Medicina</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section section-contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">Comienza hoy</p>
+            <h2>Recibe una propuesta personalizada para tu semestre.</h2>
+            <p>
+              Cuentanos tu situacion academica y te contactaremos con una ruta
+              de trabajo recomendada para tus objetivos.
+            </p>
+            <ul class="contact-points">
+              <li>Respuesta inicial en menos de 24 horas.</li>
+              <li>Modalidad online y presencial segun disponibilidad.</li>
+              <li>Programas individuales y grupales.</li>
+            </ul>
+          </div>
           <form id="contact-form" class="contact-form">
-            <label for="nombre">Nombre</label>
+            <label for="nombre">Nombre completo</label>
             <input id="nombre" name="nombre" type="text" required />
 
-            <label for="email">Correo electrónico</label>
+            <label for="email">Correo electronico</label>
             <input id="email" name="email" type="email" required />
+
+            <label for="programa">Programa de interes</label>
+            <select id="programa" name="programa" required>
+              <option value="">Selecciona una opcion</option>
+              <option value="tutorias">Tutorias 1:1</option>
+              <option value="plan">Planificacion academica</option>
+              <option value="examenes">Preparacion de examenes</option>
+              <option value="integral">Programa integral</option>
+            </select>
 
             <label for="mensaje">Mensaje</label>
             <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
 
-            <button type="submit" class="btn">Enviar</button>
+            <button type="submit" class="btn btn-primary btn-block">
+              Solicitar asesoria
+            </button>
             <p id="form-message" class="form-message" aria-live="polite"></p>
           </form>
         </div>
@@ -98,8 +273,12 @@
     </main>
 
     <footer class="footer">
-      <div class="container">
-        <p>&copy; <span id="year"></span> ApoyoUniversitario. Todos los derechos reservados.</p>
+      <div class="container footer-grid">
+        <p class="brand-foot">
+          <span class="brand-mark">AU</span>
+          ApoyoUniversitario
+        </p>
+        <p>&copy; <span id="year"></span> Todos los derechos reservados.</p>
       </div>
     </footer>
 

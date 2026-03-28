@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ApoyoUniversitario: recursos, tutorías y orientación para estudiantes."
+    />
+    <title>ApoyoUniversitario</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a href="#inicio" class="brand">ApoyoUniversitario</a>
+        <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+        <nav class="menu">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="container hero-content">
+          <h1>Impulsa tu rendimiento universitario</h1>
+          <p>
+            Te acompañamos con tutorías personalizadas, guías de estudio y
+            asesoría académica para que alcances tus metas.
+          </p>
+          <a href="#contacto" class="btn">Solicitar información</a>
+        </div>
+      </section>
+
+      <section id="servicios" class="section">
+        <div class="container">
+          <h2>Nuestros servicios</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Tutorías 1:1</h3>
+              <p>
+                Sesiones enfocadas en tus materias y dudas puntuales para avanzar
+                con claridad.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Plan de estudio</h3>
+              <p>
+                Organización semanal, técnicas de aprendizaje y seguimiento de
+                objetivos.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Preparación de exámenes</h3>
+              <p>
+                Estrategias, simulacros y revisión de temas clave para llegar con
+                confianza.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="beneficios" class="section alt">
+        <div class="container">
+          <h2>¿Por qué elegirnos?</h2>
+          <ul class="benefits">
+            <li>Metodología práctica y adaptada a tu ritmo.</li>
+            <li>Materiales claros y actualizados.</li>
+            <li>Atención cercana y acompañamiento continuo.</li>
+            <li>Modalidad flexible: online o presencial.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contacto" class="section">
+        <div class="container">
+          <h2>Contáctanos</h2>
+          <form id="contact-form" class="contact-form">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required />
+
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Enviar</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> ApoyoUniversitario. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

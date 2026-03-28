@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ApoyoUniversitario | Tu companero academico</title>
+    <meta
+      name="description"
+      content="Plataforma de apoyo universitario con tutores, recursos y comunidad para mejorar tu rendimiento academico."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="#inicio" class="logo">ApoyoUniversitario</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="mainNav">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#metodo">Metodo</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="container hero-content">
+          <div>
+            <p class="eyebrow">Acompanamiento academico</p>
+            <h1>Estudia mejor con apoyo universitario personalizado</h1>
+            <p class="lead">
+              Te ayudamos a organizarte, resolver dudas y aprobar con confianza.
+              Desde primer ingreso hasta tesis, te acompanamos en cada paso.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contacto">Quiero asesoria</a>
+              <a class="btn btn-secondary" href="#servicios">Ver servicios</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>Resultados reales</h2>
+            <ul>
+              <li>+500 estudiantes asesorados</li>
+              <li>92% mejoro sus calificaciones</li>
+              <li>Sesiones en linea y presenciales</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="servicios">
+        <div class="container">
+          <h2>Servicios principales</h2>
+          <div class="grid cards">
+            <article class="card">
+              <h3>Tutorias por materia</h3>
+              <p>
+                Refuerza temas complejos con sesiones enfocadas en tu plan de
+                estudios.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Planificacion de estudio</h3>
+              <p>
+                Disena rutinas y objetivos semanales para estudiar sin
+                saturarte.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Asesoria para tesis</h3>
+              <p>
+                Recibe apoyo metodologico para estructurar, escribir y defender
+                tu proyecto.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="metodo">
+        <div class="container">
+          <h2>Nuestro metodo de trabajo</h2>
+          <div class="grid steps">
+            <div class="step">
+              <span>1</span>
+              <h3>Diagnostico</h3>
+              <p>Evaluamos tu nivel y necesidades academicas.</p>
+            </div>
+            <div class="step">
+              <span>2</span>
+              <h3>Plan de accion</h3>
+              <p>Definimos metas claras, practicas y medibles.</p>
+            </div>
+            <div class="step">
+              <span>3</span>
+              <h3>Seguimiento</h3>
+              <p>Medimos avances para asegurar resultados sostenibles.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonios">
+        <div class="container">
+          <h2>Lo que dicen estudiantes</h2>
+          <div class="grid testimonials">
+            <blockquote>
+              "Pase estadistica gracias a las tutorias. Excelente acompanamiento
+              y paciencia."
+              <cite>- Mariana, Ingenieria</cite>
+            </blockquote>
+            <blockquote>
+              "Me ayudaron a organizar mis tiempos y reduje mucho mi estres en
+              examenes."
+              <cite>- Carlos, Administracion</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" id="contacto">
+        <div class="container cta-content">
+          <div>
+            <h2>Empieza hoy tu mejora academica</h2>
+            <p>
+              Escribenos y agenda una sesion inicial para definir tu ruta de
+              estudio.
+            </p>
+          </div>
+          <form class="contact-form">
+            <label>
+              Nombre
+              <input type="text" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Correo
+              <input type="email" placeholder="tu@email.com" required />
+            </label>
+            <label>
+              Mensaje
+              <textarea rows="4" placeholder="Cuentanos en que te apoyamos"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> ApoyoUniversitario</p>
+        <a href="#inicio">Volver arriba</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
